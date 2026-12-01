@@ -389,6 +389,8 @@ const KNOWN_UNREACHABLE = new Set([
 	"components-atoms-selection-RadioButton",
 	"components-molecules-ButtonLink",
 	"components-molecules-ButtonTag",
+	// Feature-gated sidebar widget (default sidebarConfig has enable: false).
+	"components-molecules-SiteInfo",
 	"components-organisms-BackToTop",
 	// Feature-gated (comments disabled, no umami configured in this test).
 	"components-organisms-comment-CommentSection",
